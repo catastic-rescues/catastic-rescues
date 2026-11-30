@@ -9,7 +9,7 @@ const cats = [
     age: 7,
     sex: "Female",
     status: "Spayed",
-    fee: 90,
+    fee: 60,
     description: "Domesticated, indoors only. Loves attention. Compatible with multiple other cats. Never been around dogs.",
     adopted: false
   },
@@ -19,7 +19,7 @@ const cats = [
     age: 6,
     sex: "Female",
     status: "Spayed",
-    fee: 90,
+    fee: 60,
     description: "Domesticated, indoors only. Loves attention. Compatible with multiple other cats. Never been around dogs.",
     adopted: false
   },
@@ -29,7 +29,7 @@ const cats = [
     age: 6,
     sex: "Male",
     status: "Neutered",
-    fee: 90,
+    fee: 60,
     description: "Domesticated, indoors only. Likes attention, can be a little shy, very gentle and sweet. Compatible with multiple other cats. Never been around dogs.",
     adopted: false
   },
@@ -39,7 +39,7 @@ const cats = [
     age: 10,
     sex: "Female",
     status: "Spayed",
-    fee: 90,
+    fee: 60,
     description: "Domesticated, indoors only. Loves attention. Compatible with multiple other cats. Never been around dogs. Will sleep next to you. Sweet and gentle.",
     adopted: false
   }
