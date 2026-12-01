@@ -74,6 +74,11 @@ section {
   padding: 4px;
   box-sizing: border-box;
   display: block;
+  transition: border-color 0.2s ease;
+}
+
+.cat-card:hover img {
+  border-color: #2e7d32;
 }
 
 .cat-info {
